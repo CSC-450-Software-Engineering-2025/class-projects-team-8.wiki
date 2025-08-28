@@ -6,7 +6,7 @@ https://discord.gg/gYq6CaXR
 ### Team Members
 
 
-Scott Mattera - sfm7545@uncw.edu
+Scott Mattera - sfm7545@uncw.edu \n
 LeighAnna Valenzuela - lrv8253@uncw.edu
 ### Role Assignments
 
