@@ -15,6 +15,7 @@ Features:
 1. Friends list, send code, and recommend based on what y'all like
 1. User Personal Profile (social media style [bio, likes, etc...])
 1. Setting to filter bars, restaurants, clubs, and star ratings
+1. Software works on Apple, Android, and web
 
 
 
