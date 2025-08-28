@@ -20,6 +20,7 @@ Features:
 1. Users can Order food online through app with Doordash API
 1. I'm feeling lucky button that recommends a completely random restaurant not based off of user preferences
 1. Reservation & Waitlist Support – Direct booking or joining waitlists at participating restaurants.
+1. Users can create a "wishlist/bucketlist" of places they want to try and can check off places they've tried since using the app
 
 
 
