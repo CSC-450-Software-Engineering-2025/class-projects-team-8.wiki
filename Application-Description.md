@@ -7,7 +7,7 @@ Features:
 1. The software recommends restaurant based on location and user profile
 1. Users can swipe left and right on restaurants. (Similar to the Tinder app)
 1. Users can leave reviews on restaurants, which impact future recommendations (posting photos)
-1. Users can input what kind of food they'd like and/or how they are feeling
+1. Users can input what kind of food they'd like, don't like, are allergic too, and how they are feeling
 1. Software uses AI to create a general profile based on past preferences (quiz-type thing)
 1. The software Suggests niche restaurants or bars in the area
 1. The software says if a restaurant delivers or pick up
@@ -17,8 +17,8 @@ Features:
 1. Users can filter bars, restaurants, clubs, and star ratings
 1. The software works on Apple, Android, and web
 1. Quick snack finder - A one-tap “I just need something fast” option to locate quick grab-and-go foods
-1. Users Order food online through app with Doordash API
-
+1. Order food online through app 
+1. I'm feeling lucky button that recommends a completely random restaurant not based off of user preferences
 
 
 
