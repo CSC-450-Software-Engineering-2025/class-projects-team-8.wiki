@@ -17,7 +17,7 @@ Features:
 1. Users can filter bars, restaurants, clubs, and star ratings
 1. The software works on Apple, Android, and web
 1. Quick snack finder - A one-tap “I just need something fast” option to locate quick grab-and-go foods
-1. Order food online through app 
+1. Users Order food online through app with Doordash API
 
 
 
