@@ -4,6 +4,9 @@ Welcome to the class-projects-team-8 wiki!
 
 ### Team Members
 
+
+Scott Mattera - sfm7545@uncw.edu
+
 ### Role Assignments
 
 ### Platform
