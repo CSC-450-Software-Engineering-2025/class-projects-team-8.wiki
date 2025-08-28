@@ -9,8 +9,8 @@ Features:
 1. Users can leave reviews on restaurants, which impact future recommendations (posting photos)
 1. Users can input what kind of food they'd like and/or how they are feeling
 1. Software uses AI to create a general profile based on past preferences (quiz-type thing)
-1. Suggests niche restaurants or bars in the area
-1. Says if they deliver or pick up
+1. The software Suggests niche restaurants or bars in the area
+1. The software says if a restaurant delivers or pick up
 1. Travel time & price
 1. Friends list, send code, and recommend based on what y'all like
 1. User Personal Profile (social media style [bio, likes, etc...])
