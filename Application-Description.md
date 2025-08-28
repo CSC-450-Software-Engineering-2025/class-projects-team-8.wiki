@@ -13,9 +13,9 @@ Features:
 1. The software says if a restaurant delivers or pick up
 1. The software lists Travel time & price
 1. Users can have a friends list, send code, and recommend based on what y'all like
-1. User Personal Profile (social media style [bio, likes, etc...])
-1. Setting to filter bars, restaurants, clubs, and star ratings
-1. Software works on Apple, Android, and web
+1. Users can create a Personal Profile (social media style [bio, likes, etc...])
+1. Users can filter bars, restaurants, clubs, and star ratings
+1. The software works on Apple, Android, and web
 
 
 
