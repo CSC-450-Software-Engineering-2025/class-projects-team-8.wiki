@@ -1,6 +1,7 @@
 Welcome to the class-projects-team-8 wiki!
 ### Team Communication
 Discord
+https://discord.gg/gYq6CaXR
 
 ### Team Members
 
