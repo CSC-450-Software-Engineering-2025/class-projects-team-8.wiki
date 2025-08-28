@@ -1,0 +1,23 @@
+## "Something" Tender App
+## (Hunger)
+
+"Something" Tender is a software that helps you decide what to eat. "Something" Tender uses AI to recommend places to eat based on the users' recent activity, preferences, and location. The app primarily targets anybody who is in the mood to eat or grab a light snack.  
+
+Features: 
+1. Recommended restaurant based on location and user profile
+1. Users can swipe left and right on restaurants. (Similar to the Tinder app)
+1. Users can leave reviews on restaurants, which impact future recommendations (posting photos)
+1. Users can input what kind of food they'd like and/or how they are feeling
+1. Software uses AI to create a general profile based on past preferences (quiz-type thing)
+1. Suggests niche restaurants or bars in the area
+1. Says if they deliver or pick up
+1. Travel time & price
+1. Friends list, send code, and recommend based on what y'all like
+1. User Personal Profile (social media style [bio, likes, etc...])
+1. Setting to filter bars, restaurants, clubs, and star ratings
+
+
+
+
+
+
