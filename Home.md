@@ -25,6 +25,8 @@ Diego Ruiz Valencia - dr8142@uncw.edu
 
 Diego Ruiz Valencia - Project Manager
 
+Joshua Preuss - Lead Developer
+
 Scott Mattera - Developer
 
 
