@@ -11,8 +11,8 @@ Features:
 1. Software uses AI to create a general profile based on past preferences (quiz-type thing)
 1. The software Suggests niche restaurants or bars in the area
 1. The software says if a restaurant delivers or pick up
-1. Travel time & price
-1. Friends list, send code, and recommend based on what y'all like
+1. The software lists Travel time & price
+1. Users can have a friends list, send code, and recommend based on what y'all like
 1. User Personal Profile (social media style [bio, likes, etc...])
 1. Setting to filter bars, restaurants, clubs, and star ratings
 1. Software works on Apple, Android, and web
