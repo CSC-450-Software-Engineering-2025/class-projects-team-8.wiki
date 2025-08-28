@@ -19,7 +19,7 @@ Features:
 1. Quick snack finder - A one-tap “I just need something fast” option to locate quick grab-and-go foods
 1. Users can Order food online through app with Doordash API
 1. I'm feeling lucky button that recommends a completely random restaurant not based off of user preferences
-
+1. Reservation & Waitlist Support – Direct booking or joining waitlists at participating restaurants.
 
 
 
