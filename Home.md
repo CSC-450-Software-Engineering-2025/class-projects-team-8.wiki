@@ -1,24 +1,20 @@
 Welcome to the class-projects-team-8 wiki!
+
 ### Team Communication
 Discord
 https://discord.gg/gYq6CaXR
 
 ### Team Members
 
-
-Scott Mattera - sfm7545@uncw.edu 
-
-
-
-LeighAnna Valenzuela - lrv8253@uncw.edu
-
+Diego Ruiz Valencia - dr8142@uncw.edu
 
 Joshua Preuss - jgp5168@uncw.edu
 
+Scott Mattera - sfm7545@uncw.edu 
 
-dean trojanowski det9840@unce.edu
+LeighAnna Valenzuela - lrv8253@uncw.edu
 
-Diego Ruiz Valencia - dr8142@uncw.edu
+Dean Trojanowski det9840@unce.edu
 
 
 ### Role Assignments
@@ -29,8 +25,10 @@ Joshua Preuss - Lead Developer
 
 Scott Mattera - Developer
 
-
 LeighAnna Valenzuela - Developer
+
+Dean Trojanowski - Developer
+
 ### Platform
 
 ### Implementation Technologies
