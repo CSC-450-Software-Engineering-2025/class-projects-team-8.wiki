@@ -31,4 +31,12 @@ Dean Trojanowski - Developer
 
 ### Platform
 
+Our software product will be a Mobile Application
+
 ### Implementation Technologies
+
+Front-End: React Native
+Back-End: Node.js & Express.js
+Artificial Intelligence: Python
+Database: SQLite
+
