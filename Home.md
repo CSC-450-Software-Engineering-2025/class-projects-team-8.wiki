@@ -31,7 +31,7 @@ Dean Trojanowski - Developer
 
 ### Platform
 
-Our software product will be a Mobile Application
+Our software product will be a **Mobile Application**
 
 ### Implementation Technologies
 
