@@ -14,7 +14,7 @@ Scott Mattera - sfm7545@uncw.edu
 
 LeighAnna Valenzuela - lrv8253@uncw.edu
 
-Dean Trojanowski det9840@unce.edu
+Dean Trojanowski det9840@uncw.edu
 
 
 ### Role Assignments
