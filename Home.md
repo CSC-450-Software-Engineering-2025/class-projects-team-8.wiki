@@ -7,6 +7,7 @@
 
 "Something" Tender is a software that helps you decide what to eat. "Something" Tender uses AI to recommend places to eat based on the users' recent activity, preferences, and location. The app primarily targets anybody who is in the mood to eat or grab a light snack.  
 
+
 ### Features: 
 * The software recommends a restaurant based on location and user profile
 * Users can swipe left and right on restaurants. (Similar to the Tinder app)
@@ -27,11 +28,13 @@
 * Users can create a "wishlist/bucketlist" of places they want to try, and can check off places they've tried since using the app
 
 
-
+<hr>
 
 ### Team Communication
 Discord
 https://discord.gg/gYq6CaXR
+
+<hr>
 
 ### Team Members
 
@@ -45,6 +48,7 @@ LeighAnna Valenzuela - lrv8253@uncw.edu
 
 Dean Trojanowski det9840@uncw.edu
 
+<hr>
 
 ### Role Assignments
 
@@ -58,9 +62,13 @@ LeighAnna Valenzuela - Developer
 
 Dean Trojanowski - Developer
 
+<hr>
+
 ### Platform
 
 Our software product will be a **Mobile Application**
+
+<hr>
 
 ### Implementation Technologies
 
