@@ -1,5 +1,3 @@
-## Welcome to Team 8's wiki!
-
 <!-- Name of the App
 ## "Something" Tender App
 ## (Hunger)
