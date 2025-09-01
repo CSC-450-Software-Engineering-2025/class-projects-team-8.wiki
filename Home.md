@@ -1,4 +1,4 @@
-Welcome to the class-projects-team-8 wiki!
+## Welcome to Team 8's wiki!
 
 ### Team Communication
 Discord
