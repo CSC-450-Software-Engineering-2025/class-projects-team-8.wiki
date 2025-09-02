@@ -81,3 +81,21 @@ Artificial Intelligence: Python
 
 Database: MariaDB / MySQL / PostgreSQL
 
+<hr>
+
+## User Roles
+
+
+### Regular User
+
+
+### Restaurant Profile
+
+
+### Guest
+
+
+### Admin
+
+
+
