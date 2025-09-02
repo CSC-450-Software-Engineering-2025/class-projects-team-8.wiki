@@ -78,5 +78,5 @@ Back-End: Node.js & Express.js
 
 Artificial Intelligence: Python
 
-Database: SQLite
+Database: MariaDB / MySQL / PostgreSQL
 
