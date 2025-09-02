@@ -21,7 +21,7 @@
 * Users can create a Personal Profile (social media style [bio, likes, etc...])
 * Users can filter bars, restaurants, clubs, and star ratings
 * The software works on Apple, Android, and web
-* 1Quick snack finder - A one-tap “I just need something fast” option to locate quick grab-and-go foods
+* Quick snack finder - A one-tap “I just need something fast” option to locate quick grab-and-go foods
 * Users can order food online through the app with the DoorDash API
 * I'm feeling lucky button that recommends a completely random restaurant, not based on user preferences
 * Reservation & Waitlist Support – Direct booking or joining waitlists at participating restaurants.
