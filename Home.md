@@ -79,23 +79,23 @@ Back-End: Node.js & Express.js
 Artificial Intelligence: Python
   - Framework: FastAPI
 
-Database: MariaDB / MySQL / PostgreSQL
+Database: MySQL
 
 <hr>
 
-## User Roles
+### User Roles
 
 
-### Regular User
+#### Regular User
 
 
-### Restaurant Profile
+#### Restaurant Profile
 
 
-### Guest
+#### Guest
 
 
-### Admin
+#### Admin
 
 
 
