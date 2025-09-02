@@ -77,6 +77,7 @@ Front-End: React Native
 Back-End: Node.js & Express.js
 
 Artificial Intelligence: Python
+  - Framework: FastAPI
 
 Database: MariaDB / MySQL / PostgreSQL
 
