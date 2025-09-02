@@ -26,6 +26,7 @@
 * I'm feeling lucky button that recommends a completely random restaurant, not based on user preferences
 * Reservation & Waitlist Support – Direct booking or joining waitlists at participating restaurants.
 * Users can create a "wishlist/bucketlist" of places they want to try, and can check off places they've tried since using the app
+* A restaurant can make an account and edit their restaurants profile, or reply to user reviews
 
 
 <hr>
