@@ -7,7 +7,14 @@
 * Reservation & Waitlist Support – Direct booking or joining waitlists at participating restaurants.
 * Users can create a "wishlist/bucketlist" of places they want to try, and can check off places they've tried since using the app
 
+### Scenarios
+* Users are shown a restaurant's profile, and they can swipe left or right to accept or decline the restaurant. The user swipes down and they are taken to the details screen that displays the details of the restaurant.
+* After looking through the details screen the user clicks the menu button and is taken to the menu screen where they can browse the restaurant's menu. They then go back to the details screen and check the reviews by clicking the reviews button.
+* If the user swipes right the restaurant is added to their likes page
+* If the user only swipes left (declines every restaurant they are given) they are taken to the fail state screen and are given the option to edit their preferences or go through the list of restaurants again.
 
+
+<img width="735" height="616" alt="Homescreen" src="https://github.com/user-attachments/assets/5002f6cd-22b3-4f03-adaa-d98e6a161c37" />
 
 
 
