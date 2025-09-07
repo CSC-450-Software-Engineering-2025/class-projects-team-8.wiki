@@ -1,4 +1,4 @@
-## Home Screen
+![alt](url)## Home Screen
 * Joshua Preuss
 ### Features
 * Users can swipe left and right on restaurants. (Similar to the Tinder app)
@@ -34,5 +34,22 @@
 
 
 
+![alt](url)
+
+### Add Restaurant To Bucket List
+This is the feature for the bucket list, the user can add a restaurant to a bucket list, the bucket list will have an option where you can check you items off, if a user does not have a bucket list, they are prompted to create one
+
+<img width="467" height="323" alt="Screenshot 2025-09-07 195309" src="https://github.com/user-attachments/assets/fa8693bb-072b-42e6-899d-547dd09ae63f" />
 
 
+
+### Friends List Page
+This page is for viewing your friends list, you can also add more friends. If adding more friends you are redirected to the QR code, text code, or another way to add friends.
+
+<img width="160" height="298" alt="Screenshot 2025-09-07 195359" src="https://github.com/user-attachments/assets/4babd1bb-5886-4bd0-94d0-53ac5e7e2762" />
+
+
+### Creating a Restaurant Page
+These are the screens for creating a restaurant account, for the restaurant accounts you can sign in, create a new, or claim an existing restaurant. When creating a restaurant you are prompted with information to add (name, number, email, tags, price, bio, pics), if you are trying to create a new restaurant but it already exists you will be prompted to sign in instead. 
+
+<img width="808" height="422" alt="Screenshot 2025-09-07 195837" src="https://github.com/user-attachments/assets/bb174725-f4a7-42dc-af35-8f1cd739da72" />
