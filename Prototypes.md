@@ -1,10 +1,10 @@
-### Create/Login & Login 
+### Create Account
 
-<img width="814" height="858" alt="image" src="https://github.com/user-attachments/assets/f3017d83-d1a8-4a69-adb2-9b820cc5b4a8" />
+<img width="1196" height="1098" alt="image" src="https://github.com/user-attachments/assets/f741235c-02dc-4a73-9f3a-57a98083e19c" />
 
 ### Create Account & Confirm Email
 
-<img width="774" height="810" alt="image" src="https://github.com/user-attachments/assets/a696f1a9-e91a-4b48-805b-43cdb22eb799" />
+<img width="1196" height="1098" alt="image" src="https://github.com/user-attachments/assets/3347b3a3-fa76-416d-9255-be04b503de37" />
 
 
 
