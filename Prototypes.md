@@ -130,16 +130,6 @@
 
 <hr>
 
-## Login/Create an Account
-* 
-### Features
-* 
-### Scenarios
-* 
-
-<img width="521" height="700" alt="image" src="https://github.com/user-attachments/assets/7970573d-395c-4dad-bcb3-552fbc82910e" />
-
-<hr>
 
 ## Edit Account Preferences / profile quiz
 * Scott Mattera
