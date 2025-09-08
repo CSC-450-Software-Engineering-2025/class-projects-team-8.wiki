@@ -70,9 +70,9 @@
 * This is the feature for the bucket list. The user can add a restaurant to a bucket list. The bucket list will have an option where you can check your items. If a user does not have a bucket list, they are prompted to create one
 
 ### Scenarios
-*
-*
-*
+* A user can add a restaurant to their bucket list
+* If no bucket list exists, then the user can create a bucket list
+* Restaurants can be checked off the bucket list.
 
 <img width="467" height="323" alt="Screenshot 2025-09-07 195309" src="https://github.com/user-attachments/assets/fa8693bb-072b-42e6-899d-547dd09ae63f" />
 
@@ -85,9 +85,8 @@
 * This page is for viewing your friends list; you can also add more friends. If adding more friends, you are redirected to the QR code, text code, or another way to add friends.
 
 ## Scenarios
-*
-*
-*
+* A user has friends and can click their friends to see restaurants their friends have liked
+* A user without friends can add more friends
 
 <img width="160" height="298" alt="Screenshot 2025-09-07 195359" src="https://github.com/user-attachments/assets/4babd1bb-5886-4bd0-94d0-53ac5e7e2762" />
 
@@ -101,9 +100,9 @@
 * These are the screens for creating a restaurant account. For the restaurant accounts, you can sign in, create a new one, or claim an existing restaurant. When creating a restaurant, you are prompted with information to add (name, number, email, tags, price, bio, pics. If you are trying to create a new restaurant but it already exists, you will be prompted to sign in instead. 
 
 ### Scenarios
-*
-*
-*
+*  A restaurant can claim their restaurant
+*  A restaurant can create a new account for their restaurant
+* If a restaurant account is already taken, the restaurant owner can sign into their restaurant 
 
 <img width="808" height="422" alt="Screenshot 2025-09-07 195837" src="https://github.com/user-attachments/assets/bb174725-f4a7-42dc-af35-8f1cd739da72" />
 
