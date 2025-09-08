@@ -20,20 +20,18 @@
 
 
 
-### Create Account
+## Create Account
 
 <img width="1196" height="1098" alt="image" src="https://github.com/user-attachments/assets/f741235c-02dc-4a73-9f3a-57a98083e19c" />
 
-### Create Account & Confirm Email
+## Create Account & Confirm Email
 
 <img width="1196" height="1098" alt="image" src="https://github.com/user-attachments/assets/3347b3a3-fa76-416d-9255-be04b503de37" />
 
 
 
-
-### LeighAnna Valenzuela
-
 ## Add Restaurant To Bucket List
+* LeighAnna Valenzuela
 This is the feature for the bucket list, the user can add a restaurant to a bucket list, the bucket list will have an option where you can check you items off, if a user does not have a bucket list, they are prompted to create one
 
 <img width="467" height="323" alt="Screenshot 2025-09-07 195309" src="https://github.com/user-attachments/assets/fa8693bb-072b-42e6-899d-547dd09ae63f" />
