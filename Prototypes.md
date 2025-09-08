@@ -111,11 +111,12 @@
 <hr>
 
 ## Creating/Joining Groups
-* 
+* Diego Ruiz Valencia
 ### Features
-* 
+* Users can have a friends list, send code, and recommend based on what y'all like
 ### Scenarios
-* 
+* A group of friends create a group in the app by scanning the QR code and are given recommendations based off of what they all like
+* The QR code fails to scan, in this case they are given an error message and are asked to try scanning again or enter the group code manually
 <img width="778" height="254" alt="image" src="https://github.com/user-attachments/assets/2b8dd116-5aae-4a07-a0f4-0790c950dd1e" />
 
 <hr>
