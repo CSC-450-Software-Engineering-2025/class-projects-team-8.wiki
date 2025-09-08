@@ -129,3 +129,15 @@
 
 <hr>
 
+## Login/Create an Account
+* 
+### Features
+* 
+### Scenarios
+* 
+
+<img width="697" height="681" alt="image" src="https://github.com/user-attachments/assets/99025ad8-4b96-4e15-a89a-6a54f3a75f7c" />
+
+<hr>
+
+
