@@ -153,6 +153,7 @@
 * Users can create a Personal Profile (social media style [bio, likes, etc...])
 ### Scenarios
 * A user creates their profile and allows their friends to see all the restaurants they have been to, their likes, dislikes, reviews and more
+* A user goes to a restaurant and loves it so much that they leave a 5 star review, this review is visible on their public profile
 <img width="220" height="344" alt="image" src="https://github.com/user-attachments/assets/285b1337-5993-4f76-8a0a-a01c9dc827cc" />
 
 ## Filters
