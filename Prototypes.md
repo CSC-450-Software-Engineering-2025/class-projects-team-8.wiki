@@ -116,6 +116,8 @@
 * 
 <img width="778" height="254" alt="image" src="https://github.com/user-attachments/assets/2b8dd116-5aae-4a07-a0f4-0790c950dd1e" />
 
+<hr>
+
 ## Quick Snack Finder/I'm Feeling Lucky
 * 
 ### Features
@@ -124,5 +126,5 @@
 * 
 <img width="855" height="419" alt="quick snack " src="https://github.com/user-attachments/assets/5b110410-26bf-4f32-8bf6-81eae42c1dba" />
 
-
+<hr>
 
