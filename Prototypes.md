@@ -141,5 +141,11 @@
 
 <hr>
 
-
+## Edit Account Preferences and Profile Quiz
+* Scott Mattera
+### Features
+*
+###Scenarios
+*
+<img width="214" height="226" alt="Screenshot 2025-09-07 214800" src="https://github.com/user-attachments/assets/f0f5f2b9-0029-4f43-bce8-a03f7ec9e707" />
 
