@@ -4,7 +4,8 @@
 
 
 ## Home Screen
-* Joshua Preuss
+#### Joshua Preuss
+
 ### Features
 * Users can swipe left and right on restaurants. (Similar to the Tinder app)
 * Users can leave reviews on restaurants, which impact future recommendations (posting photos)
@@ -13,60 +14,97 @@
 * Users can create a "wishlist/bucketlist" of places they want to try, and can check off places they've tried since using the app
 
 ### Scenarios
-* Users are shown a restaurant's profile, and they can swipe left or right to accept or decline the restaurant. The user swipes down and they are taken to the details screen that displays the details of the restaurant.
-* After looking through the details screen the user clicks the menu button and is taken to the menu screen where they can browse the restaurant's menu. They then go back to the details screen and check the reviews by clicking the reviews button.
-* If the user swipes right the restaurant is added to their likes page
-* If the user only swipes left (declines every restaurant they are given) they are taken to the fail state screen and are given the option to edit their preferences or go through the list of restaurants again.
+* Users are shown a restaurant's profile, and they can swipe left or right to accept or decline the restaurant. The user swipes down, and they are taken to a details screen that displays the restaurant's details.
+* After looking through the details screen, the user clicks the menu button and is taken to the menu screen, where they can browse the restaurant's menu. They then return to the details screen and check the reviews by clicking the "Reviews" button.
+* If the user swipes right, the restaurant is added to their likes page
+* If the user only swipes left (declines every restaurant they are given), they are taken to the fail state screen and are given the option to edit their preferences or go through the list of restaurants again.
 
 
 <img width="720" height="445" alt="Screenshot 2025-09-07 183820" src="https://github.com/user-attachments/assets/3debc418-703f-4e5e-b22c-9cab46909407" />
 
 
-
+<hr>
 
 
 ## Create Account
-* 
+#### Diego Ruiz Valencia
+
 ### Features
+* User can create an account
+* Users can put their preferred email
+* Users can set a preferred password
+
 ### Scenarios
+* Users can sign in if their email is being used
+* User types an email that is already being used
 
-<img width="1196" height="1098" alt="image" src="https://github.com/user-attachments/assets/f741235c-02dc-4a73-9f3a-57a98083e19c" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/f741235c-02dc-4a73-9f3a-57a98083e19c" />
 
-## Create Account & Confirm Email
-* 
+<hr>
+
+## Confirm Email
+
+#### Diego Ruiz Valencia
+
 ### Features
+* Users are sent a code to their email
+* User can resend confirmation code
+ 
+
 ### Scenarios
+* User inputs an invalid confirmation code
+* User can verify email with confirmation code
 
-<img width="1196" height="1098" alt="image" src="https://github.com/user-attachments/assets/3347b3a3-fa76-416d-9255-be04b503de37" />
 
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/985b24c2-da9b-4b27-a82e-cce457b1da41" />
+
+<hr>
 
 
 ## Add Restaurant To Bucket List
-* LeighAnna Valenzuela
-### Featrues
-* This is the feature for the bucket list, the user can add a restaurant to a bucket list, the bucket list will have an option where you can check you items off, if a user does not have a bucket list, they are prompted to create one
+#### LeighAnna Valenzuela
+
+### Features
+* This is the feature for the bucket list. The user can add a restaurant to a bucket list. The bucket list will have an option where you can check your items. If a user does not have a bucket list, they are prompted to create one
+
 ### Scenarios
+*
+*
+*
 
 <img width="467" height="323" alt="Screenshot 2025-09-07 195309" src="https://github.com/user-attachments/assets/fa8693bb-072b-42e6-899d-547dd09ae63f" />
 
-
+<hr>
 
 ## Friends List Page
-* LeighAnna Valenzuela
+#### LeighAnna Valenzuela
+
 ### Features
-* This page is for viewing your friends list, you can also add more friends. If adding more friends you are redirected to the QR code, text code, or another way to add friends.
-### Scenarios
+* This page is for viewing your friends list; you can also add more friends. If adding more friends, you are redirected to the QR code, text code, or another way to add friends.
+
+## Scenarios
+*
+*
+*
 
 <img width="160" height="298" alt="Screenshot 2025-09-07 195359" src="https://github.com/user-attachments/assets/4babd1bb-5886-4bd0-94d0-53ac5e7e2762" />
 
 
+<hr>
+
 ## Creating a Restaurant Page
-* LeighAnna Valenzuela
+#### LeighAnna Valenzuela
+
 ### Features
-* These are the screens for creating a restaurant account, for the restaurant accounts you can sign in, create a new, or claim an existing restaurant. When creating a restaurant you are prompted with information to add (name, number, email, tags, price, bio, pics), if you are trying to create a new restaurant but it already exists you will be prompted to sign in instead. 
+* These are the screens for creating a restaurant account. For the restaurant accounts, you can sign in, create a new one, or claim an existing restaurant. When creating a restaurant, you are prompted with information to add (name, number, email, tags, price, bio, pics. If you are trying to create a new restaurant but it already exists, you will be prompted to sign in instead. 
+
 ### Scenarios
+*
+*
+*
 
 <img width="808" height="422" alt="Screenshot 2025-09-07 195837" src="https://github.com/user-attachments/assets/bb174725-f4a7-42dc-af35-8f1cd739da72" />
+
 
 
 ## Creating/Joining Groups
