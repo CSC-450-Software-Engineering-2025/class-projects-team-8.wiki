@@ -5,7 +5,7 @@
 <hr>
 
 ## Home Screen
-#### Joshua Preuss
+* Joshua Preuss
 
 ### Features
 * Users can swipe left and right on restaurants. (Similar to the Tinder app)
@@ -28,7 +28,7 @@
 
 
 ## Create Account
-#### Diego Ruiz Valencia
+* Diego Ruiz Valencia
 
 ### Features
 * User can create an account
@@ -45,7 +45,7 @@
 
 ## Confirm Email
 
-#### Diego Ruiz Valencia
+* Diego Ruiz Valencia
 
 ### Features
 * Users are sent a code to their email
@@ -63,7 +63,7 @@
 
 
 ## Add Restaurant To Bucket List
-#### LeighAnna Valenzuela
+* LeighAnna Valenzuela
 
 ### Features
 * This is the feature for the bucket list. The user can add a restaurant to a bucket list. The bucket list will have an option where you can check your items. If a user does not have a bucket list, they are prompted to create one
@@ -78,7 +78,7 @@
 <hr>
 
 ## Friends List Page
-#### LeighAnna Valenzuela
+* LeighAnna Valenzuela
 
 ### Features
 * This page is for viewing your friends list; you can also add more friends. If adding more friends, you are redirected to the QR code, text code, or another way to add friends.
@@ -94,7 +94,7 @@
 <hr>
 
 ## Creating a Restaurant Page
-#### LeighAnna Valenzuela
+* LeighAnna Valenzuela
 
 ### Features
 * These are the screens for creating a restaurant account. For the restaurant accounts, you can sign in, create a new one, or claim an existing restaurant. When creating a restaurant, you are prompted with information to add (name, number, email, tags, price, bio, pics. If you are trying to create a new restaurant but it already exists, you will be prompted to sign in instead. 
