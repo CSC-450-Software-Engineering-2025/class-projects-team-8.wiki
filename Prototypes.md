@@ -35,6 +35,7 @@
 
 
 ![alt](url)
+### LeighAnna Valenzuela
 
 ### Add Restaurant To Bucket List
 This is the feature for the bucket list, the user can add a restaurant to a bucket list, the bucket list will have an option where you can check you items off, if a user does not have a bucket list, they are prompted to create one
