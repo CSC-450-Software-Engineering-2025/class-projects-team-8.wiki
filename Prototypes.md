@@ -1,3 +1,8 @@
+## User Flow Diagram
+
+<img width="882" height="755" alt="User flow" src="https://github.com/user-attachments/assets/1e18cce2-eb6c-4fb1-96a7-b2ec34811132" />
+
+
 ## Home Screen
 * Joshua Preuss
 ### Features
