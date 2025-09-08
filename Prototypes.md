@@ -141,5 +141,14 @@
 
 <hr>
 
-## Edit Account Preferences
-## Take Profile Quiz
+## Edit Account Preferences / profile quiz
+* 
+### Features
+* Users can input what kind of food they'd like, don't like, are allergic to, and how they are feeling
+### Scenarios
+* When a user signs up for the app, they are prompted with a quiz to allow users to enter their preferences. These are used by the AI to find them restaurants
+* A user wants to change their preferences to get a different search so they navigate to the change preferences screen and change them
+* A user could enter too many preferences, and the app can not find them a restaurant, at this point they would be prompted to change the preferences. 
+<img width="665" height="491" alt="image" src="https://github.com/user-attachments/assets/6aea0704-d95d-4327-9900-149581bd7d79" />
+
+
