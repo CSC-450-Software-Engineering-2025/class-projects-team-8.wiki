@@ -67,3 +67,13 @@
 ### Scenarios
 
 <img width="808" height="422" alt="Screenshot 2025-09-07 195837" src="https://github.com/user-attachments/assets/bb174725-f4a7-42dc-af35-8f1cd739da72" />
+
+
+## Creating/Joining Groups
+* 
+### Features
+* 
+### Scenarios
+* 
+<img width="778" height="254" alt="image" src="https://github.com/user-attachments/assets/2b8dd116-5aae-4a07-a0f4-0790c950dd1e" />
+
