@@ -123,9 +123,9 @@
 ## Quick Snack Finder/I'm Feeling Lucky
 * Scott Mattera
 ### Features
-* A random restaurant is found for the user.
+* I'm feeling lucky button that recommends a completely random restaurant, not based on user preferences
 ### Scenarios
-* The user is given a random restaurant
+* The user has absolutely no idea what they want to eat, so they leave it up to chance and press the "I'm Feeling Lucky" button and are given a completely random restaurant in their area.
 <img width="855" height="419" alt="quick snack " src="https://github.com/user-attachments/assets/5b110410-26bf-4f32-8bf6-81eae42c1dba" />
 
 <hr>
