@@ -14,10 +14,7 @@
 * If the user only swipes left (declines every restaurant they are given) they are taken to the fail state screen and are given the option to edit their preferences or go through the list of restaurants again.
 
 
-<img width="735" height="616" alt="Homescreen" src="https://github.com/user-attachments/assets/5002f6cd-22b3-4f03-adaa-d98e6a161c37" />
-
-
-
+<img width="720" height="445" alt="Screenshot 2025-09-07 183820" src="https://github.com/user-attachments/assets/3debc418-703f-4e5e-b22c-9cab46909407" />
 
 
 
