@@ -157,7 +157,7 @@
 <img width="220" height="344" alt="image" src="https://github.com/user-attachments/assets/285b1337-5993-4f76-8a0a-a01c9dc827cc" />
 
 ## Filters
-* Scott Mattera
+* Diego Ruiz Valencia
 ### Features
 * Users can filter bars, restaurants, clubs, and star ratings
 ### Scenarios
