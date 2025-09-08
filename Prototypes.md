@@ -140,14 +140,5 @@
 
 <hr>
 
-## Liked Resturants
-* 
-### Features
-* 
-### Scenarios
-* 
-<img width="628" height="500" alt="image" src="https://github.com/user-attachments/assets/12f81589-e16f-49b9-93f6-b355627a94ca" />
-
-<hr>
 
 
