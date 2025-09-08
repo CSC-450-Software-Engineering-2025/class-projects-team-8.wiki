@@ -147,4 +147,11 @@
 * A user could enter too many preferences, and the app can not find them a restaurant, at this point they would be prompted to change the preferences. 
 <img width="665" height="491" alt="image" src="https://github.com/user-attachments/assets/6aea0704-d95d-4327-9900-149581bd7d79" />
 
+## User Profile
+* Joshua Preuss
+### Features
+* Users can create a Personal Profile (social media style [bio, likes, etc...])
+### Scenarios
+* A user creates their profile and allows their friends to see all the restaurants they have been to, their likes, dislikes, reviews and more
+<img width="220" height="344" alt="image" src="https://github.com/user-attachments/assets/285b1337-5993-4f76-8a0a-a01c9dc827cc" />
 
