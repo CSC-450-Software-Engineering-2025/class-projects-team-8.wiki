@@ -1,4 +1,4 @@
-![alt](url)## Home Screen
+## Home Screen
 * Joshua Preuss
 ### Features
 * Users can swipe left and right on restaurants. (Similar to the Tinder app)
