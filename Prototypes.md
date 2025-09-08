@@ -155,3 +155,13 @@
 * A user creates their profile and allows their friends to see all the restaurants they have been to, their likes, dislikes, reviews and more
 <img width="220" height="344" alt="image" src="https://github.com/user-attachments/assets/285b1337-5993-4f76-8a0a-a01c9dc827cc" />
 
+## Filters
+* Scott Mattera
+### Features
+* Users can filter bars, restaurants, clubs, and star ratings
+### Scenarios
+* A user clicks the filter icon to refine their search for a specific session without changing their overall preferences
+* A user uses the filter to search for more than just restaurants, when they want to go to a bar or a club
+
+<img width="275" height="535" alt="image" src="https://github.com/user-attachments/assets/61d75a11-0c05-4869-b59a-c3f5d8e950c5" />
+
