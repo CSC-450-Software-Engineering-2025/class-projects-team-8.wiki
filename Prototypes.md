@@ -139,6 +139,8 @@
 * Scott Mattera
 ### Features
 * Users can input what kind of food they'd like, don't like, are allergic to, and how they are feeling
+* Software uses AI to create a general profile based on past preferences (quiz-type thing)
+
 ### Scenarios
 * When a user signs up for the app, they are prompted with a quiz to allow users to enter their preferences. These are used by the AI to find them restaurants
 * A user wants to change their preferences to get a different search so they navigate to the change preferences screen and change them
