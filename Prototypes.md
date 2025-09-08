@@ -57,7 +57,8 @@
 * User can verify email with confirmation code
 
 
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/985b24c2-da9b-4b27-a82e-cce457b1da41" />
+<img width="586" height="559" alt="image" src="https://github.com/user-attachments/assets/56bf607f-ae38-49ea-b8f4-dda9fff8d6e9" />
+
 
 <hr>
 
