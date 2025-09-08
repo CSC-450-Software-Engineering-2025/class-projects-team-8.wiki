@@ -2,6 +2,7 @@
 
 <img width="882" height="755" alt="User flow" src="https://github.com/user-attachments/assets/1e18cce2-eb6c-4fb1-96a7-b2ec34811132" />
 
+<hr>
 
 ## Home Screen
 #### Joshua Preuss
@@ -105,7 +106,7 @@
 
 <img width="808" height="422" alt="Screenshot 2025-09-07 195837" src="https://github.com/user-attachments/assets/bb174725-f4a7-42dc-af35-8f1cd739da72" />
 
-
+<hr>
 
 ## Creating/Joining Groups
 * 
