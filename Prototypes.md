@@ -121,7 +121,7 @@
 <hr>
 
 ## Quick Snack Finder/I'm Feeling Lucky
-* The "I'm Feeling Lucky" button finds a random restaurant for you to try without using your previous preferences. The button is found to the side of the main menu.
+* Scott Mattera
 ### Features
 * A random restaurant is found for the user.
 ### Scenarios
