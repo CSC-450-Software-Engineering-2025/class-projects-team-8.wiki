@@ -1,5 +1,7 @@
 ## User Flow Diagram
 
+* Dean Trojanowski
+
 <img width="882" height="755" alt="User flow" src="https://github.com/user-attachments/assets/1e18cce2-eb6c-4fb1-96a7-b2ec34811132" />
 
 <hr>
@@ -45,7 +47,7 @@
 
 ## Confirm Email
 
-* Diego Ruiz Valencia
+* Diego Ruiz Valencia & Dean Trojanowski
 
 ### Features
 * Users are sent a code to their email
