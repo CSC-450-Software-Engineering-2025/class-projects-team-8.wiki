@@ -86,7 +86,7 @@
 ### Features
 * This page is for viewing your friends list; you can also add more friends. If adding more friends, you are redirected to the QR code, text code, or another way to add friends.
 
-## Scenarios
+### Scenarios
 * A user has friends and can click their friends to see restaurants their friends have liked
 * A user without friends can add more friends
 
