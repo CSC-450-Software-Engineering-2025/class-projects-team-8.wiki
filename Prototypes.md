@@ -142,7 +142,7 @@
 <hr>
 
 ## Edit Account Preferences / profile quiz
-* 
+* Scott Mattera
 ### Features
 * Users can input what kind of food they'd like, don't like, are allergic to, and how they are feeling
 ### Scenarios
