@@ -124,8 +124,10 @@
 * Scott Mattera
 ### Features
 * I'm feeling lucky button that recommends a completely random restaurant, not based on user preferences
+* Quick snack finder - A one-tap “I just need something fast” option to locate quick grab-and-go foods
 ### Scenarios
 * The user has absolutely no idea what they want to eat, so they leave it up to chance and press the "I'm Feeling Lucky" button and are given a completely random restaurant in their area.
+* The user wants something quick to eat near them so they click the "Quick Snack" button and are given the closest and fastest restaurant to them
 <img width="855" height="419" alt="quick snack " src="https://github.com/user-attachments/assets/5b110410-26bf-4f32-8bf6-81eae42c1dba" />
 
 <hr>
