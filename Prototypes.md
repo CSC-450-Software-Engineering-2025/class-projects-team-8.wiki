@@ -51,7 +51,7 @@
 
 ### Features
 * Users are sent a code to their email
-* User can resend confirmation code
+* User can resend confirmation code which will allow access to
  
 
 ### Scenarios
