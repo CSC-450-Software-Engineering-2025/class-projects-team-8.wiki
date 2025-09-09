@@ -51,12 +51,12 @@
 
 ### Features
 * Users are sent a code to their email
-* User can resend confirmation code which will allow access to
+* User can resend confirmation code
  
 
 ### Scenarios
 * User inputs an invalid confirmation code
-* User can verify email with confirmation code
+* User can verify email with confirmation code for security safety allowing user safe access to gui. 
 
 
 <img width="592" height="568" alt="image" src="https://github.com/user-attachments/assets/30836592-28d3-4948-ac59-70fdfd01f3c1" />
