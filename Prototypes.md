@@ -17,10 +17,9 @@
 * Users can create a "wishlist/bucketlist" of places they want to try, and can check off places they've tried since using the app
 
 ### Scenarios
-* Users are shown a restaurant's profile, and they can swipe left or right to accept or decline the restaurant. The user swipes down, and they are taken to a details screen that displays the restaurant's details.
+* A user opens the app and is shown a restaurant's profile. After reading the description they swipe right on the restaurant, and it is added to their likes page
 * After looking through the details screen, the user clicks the menu button and is taken to the menu screen, where they can browse the restaurant's menu. They then return to the details screen and check the reviews by clicking the "Reviews" button.
-* If the user swipes right, the restaurant is added to their likes page
-* If the user only swipes left (declines every restaurant they are given), they are taken to the fail state screen and are given the option to edit their preferences or go through the list of restaurants again.
+* The user swipes left on every restaurant they are given, eventually they exhaust all possible options that fit their preferences and are taken to the fail state screen where they can edit their preferences or go through the list again.
 
 
 <img width="720" height="445" alt="Screenshot 2025-09-07 183820" src="https://github.com/user-attachments/assets/3debc418-703f-4e5e-b22c-9cab46909407" />
