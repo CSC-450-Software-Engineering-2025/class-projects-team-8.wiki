@@ -122,7 +122,7 @@
 * A group of friends create a group in the app by scanning the QR code and are given recommendations based off of what they all like
 * The QR code fails to scan; in this case they are given an error message and are asked to try scanning again or enter the group code manually
 * The code was typed incorrectly; in this case they are given an error message and prompted to try the code agian
-<img width="778" height="254" alt="image" src="https://github.com/user-attachments/assets/2b8dd116-5aae-4a07-a0f4-0790c950dd1e" />
+<img width="610" height="226" alt="image" src="https://github.com/user-attachments/assets/bd9e4c74-607d-49dc-8cfa-6eb1d644910e" />
 
 <hr>
 
