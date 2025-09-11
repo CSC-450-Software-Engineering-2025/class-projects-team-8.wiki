@@ -49,13 +49,13 @@
 * Diego Ruiz Valencia & Dean Trojanowski
 
 ### Features
-* Users are sent a code to their email
+* Users are sent a code to their email 
 * User can resend confirmation code
  
 
 ### Scenarios
 * User inputs an invalid confirmation code
-* User can verify email with confirmation code for security safety allowing user safe access to gui. 
+* A user creates a new account and they are sent a confirmation code in their email
 
 
 <img width="592" height="568" alt="image" src="https://github.com/user-attachments/assets/30836592-28d3-4948-ac59-70fdfd01f3c1" />
@@ -71,9 +71,9 @@
 * This is the feature for the bucket list. The user can add a restaurant to a bucket list. The bucket list will have an option where you can check your items. If a user does not have a bucket list, they are prompted to create one
 
 ### Scenarios
-* A user can add a restaurant to their bucket list
-* If no bucket list exists, then the user can create a bucket list
-* Restaurants can be checked off the bucket list.
+* A user searches for a resturant and clicks the button to add it to their bucket list
+* The user does not currently have a bucket list so they click the option to create a new one
+* A user visits a resturant on their bucket list so they go into the list and check off the resturant
 
 <img width="467" height="323" alt="Screenshot 2025-09-07 195309" src="https://github.com/user-attachments/assets/fa8693bb-072b-42e6-899d-547dd09ae63f" />
 
