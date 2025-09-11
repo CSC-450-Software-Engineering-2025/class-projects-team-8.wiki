@@ -84,10 +84,13 @@
 
 ### Features
 * This page is for viewing your friends list; you can also add more friends. If adding more friends, you are redirected to the QR code, text code, or another way to add friends.
+* Friend requests are sent, and the recipient can accept or decline them
+* Users can view their friends likes on their profile page
+
 
 ### Scenarios
-* A user has friends and can click their friends to see restaurants their friends have liked
-* A user without friends can add more friends
+* A user sends friend requests to all their friends
+* A user receives a friend request from someone they do not know, they click decline to decline the request
 
 <img width="160" height="298" alt="Screenshot 2025-09-07 195359" src="https://github.com/user-attachments/assets/4babd1bb-5886-4bd0-94d0-53ac5e7e2762" />
 
@@ -98,12 +101,14 @@
 * LeighAnna Valenzuela
 
 ### Features
-* These are the screens for creating a restaurant account. For the restaurant accounts, you can sign in, create a new one, or claim an existing restaurant. When creating a restaurant, you are prompted with information to add (name, number, email, tags, price, bio, pics. If you are trying to create a new restaurant but it already exists, you will be prompted to sign in instead. 
-
-### Scenarios
 *  A restaurant can claim their restaurant
 *  A restaurant can create a new account for their restaurant
-* If a restaurant account is already taken, the restaurant owner can sign into their restaurant 
+* If a restaurant account is already taken, the restaurant owner can sign into their restaurant
+
+### Scenarios
+* A restaurant owner logs into the app and creates a new account for their restaurant
+* A restaurant owner edits their menu and uploads promotions from their restaurant account
+
 
 <img width="808" height="422" alt="Screenshot 2025-09-07 195837" src="https://github.com/user-attachments/assets/bb174725-f4a7-42dc-af35-8f1cd739da72" />
 
