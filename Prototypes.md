@@ -37,8 +37,8 @@
 * Users can set a preferred password
 
 ### Scenarios
-* Users can sign in if their email is being used
-* User types an email that is already being used
+* A user types their email and password in and clicks create account. 
+* User types an email that is already being used and is given the opportunity to try another one
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/f741235c-02dc-4a73-9f3a-57a98083e19c" />
 
