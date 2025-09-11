@@ -72,7 +72,7 @@ Our software product will be a **Mobile Application**
 
 ### Implementation Technologies
 
-Front-End: React Native
+Front-End: Iconic Framework
 
 Back-End: Node.js & Express.js
 
