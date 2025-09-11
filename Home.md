@@ -72,7 +72,7 @@ Our software product will be a **Mobile Application**
 
 ### Implementation Technologies
 
-Front-End: Iconic Framework
+Front-End: Ionic Framework
 
 Back-End: Node.js & Express.js
 
