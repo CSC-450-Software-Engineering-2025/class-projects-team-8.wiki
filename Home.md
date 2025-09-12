@@ -81,6 +81,10 @@ Artificial Intelligence: Python
 
 Database: MySQL
 
+Maps & Travel time: Google Maps API
+
+Real Time Features: WebSockets (Socket.IO with Node.js)
+
 <hr>
 
 ### User Roles
