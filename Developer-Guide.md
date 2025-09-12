@@ -1,6 +1,6 @@
 ## Developer Tools - Install / Download Links
 ### Node.js (includes npm)
-Required for both front end and backend
+Required for both front end and backend\n
 Download LTS version from the official site: https://nodejs.org/
 
 ### Ionic CLI
