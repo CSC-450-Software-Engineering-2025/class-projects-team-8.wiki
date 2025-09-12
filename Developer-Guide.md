@@ -12,7 +12,7 @@
 * Official Express installation docs: https://expressjs.com/en/starter/installing.html
 
 ### Python 3
-* For AI components + Fast API
+* For AI components + Fast API  
 * Official Python download page: https://www.python.org/downloads/
 
 ### Fast API + ASGI server
@@ -22,3 +22,19 @@
 ### Mobile SDKs / Emulators
 * Android Studio (for Android builds), Xcode (for iOS, macOS)
 * See Ionic docs for "native build": https://ionicstart.com/modules/setting-up-environment/
+
+***
+## Tutorials
+### Ionic
+* How to Install and Develop Your First Ionic App – Step-by-Step Guide (MoldStud)
+* https://moldstud.com/articles/p-how-to-install-and-develop-your-first-ionic-app-step-by-step-guide
+### Node.js
+* How to Get Started with Node.js and Express (DigitalOcean)
+* https://www.digitalocean.com/community/tutorials/nodejs-express-basics
+### Express
+* Setup Node.js Express Project: A Beginner’s Guide (daily.dev)
+* https://daily.dev/blog/setup-nodejs-express-project-a-beginners-guide
+### FastAPI
+* First Steps — FastAPI Tutorial (official docs) - https://fastapi.tiangolo.com/tutorial/first-steps/
+* Getting Started with Python and FastAPI: A Complete Beginner’s Guide (PyImageSearch) - https://pyimagesearch.com/2025/03/17/getting-started-with-python-and-fastapi-a-complete-beginners-guide/
+* Real Python: FastAPI-Python Web APIs - 
