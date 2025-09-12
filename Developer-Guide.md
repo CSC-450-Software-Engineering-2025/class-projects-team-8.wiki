@@ -37,4 +37,4 @@
 ### FastAPI
 * First Steps — FastAPI Tutorial (official docs) - https://fastapi.tiangolo.com/tutorial/first-steps/
 * Getting Started with Python and FastAPI: A Complete Beginner’s Guide (PyImageSearch) - https://pyimagesearch.com/2025/03/17/getting-started-with-python-and-fastapi-a-complete-beginners-guide/
-* Real Python: FastAPI-Python Web APIs - 
+* Real Python: FastAPI-Python Web APIs - https://realpython.com/fastapi-python-web-apis/
