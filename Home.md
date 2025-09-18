@@ -101,5 +101,9 @@ Real Time Features: WebSockets (Socket.IO with Node.js)
 
 #### Restaurant Admin
 
+< hr >
+
+### Architecture
+
 
 
