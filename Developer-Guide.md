@@ -9,7 +9,7 @@
 
 ### Express.js
 * Install via npm in your Node project (part of Node.js)
-* Official Express installation docs: <a href="https://expressjs.com/en/starter/installing.html" target="_blank"> Express.js </a>
+* Official Express installation docs: https://expressjs.com/en/starter/installing.html
 
 ### Python 3
 * For AI components + Fast API  
