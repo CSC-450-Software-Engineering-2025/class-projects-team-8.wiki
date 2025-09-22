@@ -28,4 +28,4 @@
 
 ### Whole Idea
 
-<img width="2000" height="200" alt="image" src="https://github.com/user-attachments/assets/78172fb7-5e8c-4172-a4ad-0238f5bd0ba1" />
+<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/78172fb7-5e8c-4172-a4ad-0238f5bd0ba1" />
