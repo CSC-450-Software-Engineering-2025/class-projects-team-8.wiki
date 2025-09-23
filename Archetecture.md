@@ -1,1 +1,1 @@
-!["Architecture"]("https://github.com/CSC-450-Software-Engineering-2025/class-projects-team-8/blob/main/images/milestone4draft.png")/
+!["Architecture"]("https://github.com/CSC-450-Software-Engineering-2025/class-projects-team-8/blob/main/images/milestone4draft.png")
