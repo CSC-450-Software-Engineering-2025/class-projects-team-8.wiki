@@ -90,16 +90,16 @@ Real Time Features: WebSockets (Socket.IO with Node.js)
 ### User Roles
 
 
-#### Hungry User
+Hungry User
 
 
-#### Restaurant
+Restaurant
 
 
-#### Guest
+Guest
 
 
-#### Restaurant Admin
+Restaurant Admin
 
 
 
