@@ -5,7 +5,7 @@
 
 ### Description:
 
-"Something" Tender is a software that helps you decide what to eat. "Something" Tender uses AI to recommend places to eat based on the users' recent activity, preferences, and location. The app primarily targets anybody who is in the mood to eat or grab a light snack.  
+Munch Match is a software that helps you decide what to eat. "Something" Tender uses AI to recommend places to eat based on the users' recent activity, preferences, and location. The app primarily targets anybody who is in the mood to eat or grab a light snack.  
 
 
 ### Features: 
