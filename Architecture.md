@@ -5,4 +5,4 @@
 
 
 ## App Architecture
-![Architecture](https://github.com/CSC-450-Software-Engineering-2025/class-projects-team-8/blob/main/images/milestone4draft.png)
+<img width="4425" height="1932" alt="image" src="https://github.com/user-attachments/assets/701615c0-f21c-47c3-a565-4052f145ed42" />
