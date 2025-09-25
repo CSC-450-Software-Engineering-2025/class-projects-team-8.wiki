@@ -5,4 +5,4 @@
 
 
 ## App Architecture
-<img width="4425" height="1932" alt="image" src="https://github.com/user-attachments/assets/701615c0-f21c-47c3-a565-4052f145ed42" />
+<img width="1000" height="1932" alt="image" src="https://github.com/user-attachments/assets/701615c0-f21c-47c3-a565-4052f145ed42" />
