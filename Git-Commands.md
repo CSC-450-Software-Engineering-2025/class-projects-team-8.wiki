@@ -2,17 +2,16 @@
 
 ![GitWorkFlow](https://github.com/user-attachments/assets/aa295b51-9541-4547-9356-66cfc5955f1d)
 
+### Make a new Branch
+
+- git checkout main
+- git pull
+- git checkout -b developBranch
+
 ### Commit changes to your Branch
 
 - **git add .** 'make sure to add the period . | stage all changes'
 - git commit -m 'message here'
-
-### Other Helpful Commands
-
-- git branch 'shows all the open branches'
-- git checkout -b developBranch 'initialize branch' 
-- git checkout branchName
-- git pull 'updating branch, retrieving all changes'
 
 ### **Merge Main into new Branch**
 
@@ -20,8 +19,13 @@
 - git merge main
 - git commit -m 'merging main to developBranch'
 
-### **This is what is done in a PR**
+### Other Helpful Commands
 
-- git checkout main
-- git merge developBranch
-- git commit -m 'merged to main'
+- git branch 'shows all the open branches'
+- git checkout branchName 'moves you to that branch'
+- git pull 'gets all changes'
+
+
+
+
+
