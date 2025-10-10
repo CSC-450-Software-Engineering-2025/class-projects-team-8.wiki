@@ -20,7 +20,7 @@
 * VS Code FastAPI tutorial: https://code.visualstudio.com/docs/python/tutorial-fastapi
 
 ### Mobile SDKs / Emulators
-* Android Studio (for Android builds), Xcode (for iOS, macOS)
+* Android Studio (for Android builds), Xcode (for iOS, macOS): https://developer.android.com/studio
 * See Ionic docs for "native build": https://ionicstart.com/modules/setting-up-environment/
 
 ***
