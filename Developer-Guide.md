@@ -88,15 +88,18 @@ ionic build
 ionic cap sync
 ```
 1. Launch android studio and open the android file in the munch-match directory.
-2. Ensure configuration is set to app. 
-3. Click **Run ▶️** (top toolbar) and select your emulator — your Ionic app will launch like a real Android app.
-4. Note; after any changes have been made to the project ensure to run 
+2. In Android Studio: File → Settings → Build, Execution, Deployment → Build Tools → Gradle
+3. Make sure Gradle JDK is explicitly set to Embedded JDK 17.
+4. Do not leave it on “Use JAVA_HOME” unless your JAVA_HOME is pointing to JDK 17.
+5. Ensure configuration is set to app. 
+6. Click **Run ▶️** (top toolbar) and select your emulator — your Ionic app will launch like a real Android app.
+7. Note; after any changes have been made to the project ensure to run 
 '''bash
+ionic build
 ionic cap sync
 '''
-## Step 6: (Optional) Run on a Real Phone
+## Step 6: Run on a Real Phone  (Currently a work in progress)
 1. On your phone → enable **Developer Options → USB Debugging**.  
-2. Connect via USB.  
+2. Connect via USB.
 3. Your phone will appear in Android Studio as a device.  
-4. Click **Run ▶️** again to install it on your phone.  
-✅ **You’re now ready to build and test your Ionic app on Android!**
+4. Click **Run ▶️** again to install it on your phone.
