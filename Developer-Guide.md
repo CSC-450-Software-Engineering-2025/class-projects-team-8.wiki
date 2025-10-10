@@ -86,9 +86,9 @@ From your Ionic project folder:
 ```bash
 ionic build
 ionic cap sync
-ionic cap open android
 ```
-This launches Android Studio with your project ready to go.  
+Launch android studio and open the android file in the munch-match directory
+Ensure configuration is set to app 
 Click **Run ▶️** (top toolbar) and select your emulator — your Ionic app will launch like a real Android app.
 ## Step 6: (Optional) Run on a Real Phone
 1. On your phone → enable **Developer Options → USB Debugging**.  
