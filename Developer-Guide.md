@@ -101,5 +101,23 @@ ionic cap sync
 ## Step 6: Run on a Real Phone  (Currently a work in progress)
 1. On your phone → enable **Developer Options → USB Debugging**.  
 2. Connect via USB.
-3. Your phone will appear in Android Studio as a device.  
-4. Click **Run ▶️** again to install it on your phone.
+3. If the phone is a Samsung; ensure to install the USB driver: https://developer.samsung.com/mobile/android-usb-driver.html
+4. Enter the following command into your terminal to ensure your device is connected properly:
+```bash
+adb devices
+```
+5. Then run:
+```bash
+ionic cap run android -1 --external
+```
+6. You should see your connected device on the list. Select it with the arrow keys and press enter.
+7. The app should be installed on your real device.
+8. If the app is insatlled properly but only shows a white screen on the real phone but works properly on the emulator. Update the phone and ensure chrome web viewis up to date. With the phone still plugged in run the following command to check;
+```bash
+adb shell dumpsys webviewupdate
+```
+9. Look for this line:
+```bash
+Current WebView package (name, version): (com.android.chrome, 66.0.3359.126)
+```
+10. Anything below 80.0.0000.000 will not work. Go to google play store and manually update chrome if it does not do so automatically.
