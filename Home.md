@@ -40,7 +40,7 @@ https://discord.gg/gYq6CaXR
 
 Diego Ruiz Valencia - dr8142@uncw.edu
 
-Joshua Preuss - jgp5168@uncw.edu
+Joshua Preuss - jgp5168@uncw.edu - preussj12
 
 Scott Mattera - sfm7545@uncw.edu 
 
