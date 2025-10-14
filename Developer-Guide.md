@@ -98,7 +98,7 @@ ionic cap sync
 ionic build
 ionic cap sync
 '''
-## Step 6: Run on a Real Phone  (Currently a work in progress)
+## Step 6: Run on a Real Phone
 1. On your phone → enable **Developer Options → USB Debugging**.  
 2. Connect via USB.
 3. If the phone is a Samsung; ensure to install the USB driver: https://developer.samsung.com/mobile/android-usb-driver.html
