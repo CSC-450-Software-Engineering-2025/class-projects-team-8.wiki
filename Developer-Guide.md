@@ -121,3 +121,16 @@ adb shell dumpsys webviewupdate
 Current WebView package (name, version): (com.android.chrome, 66.0.3359.126)
 ```
 10. Anything below 80.0.0000.000 will not work. Go to google play store and manually update chrome if it does not do so automatically.
+
+
+
+# Linting Guide
+
+This project uses **ESLint** to check code quality and maintain consistent formatting across all TypeScript and React files.
+
+## 🔍 Check for Issues
+
+Run the following command to scan your code:
+
+```bash
+npx eslint "src/**/*.{ts,tsx,js,jsx}"
