@@ -24,6 +24,29 @@
 * See Ionic docs for "native build": https://ionicstart.com/modules/setting-up-environment/
 
 ***
+## HOW TO RUN THE BACKEND
+* Create a new terminal and navigate to the backend folder
+* run 'npm start'
+* This will create an express server using localhost:3000 (make sure nothing else is running on localhost:3000, like the 
+docker labs)
+* You will see all route calls in this terminal window
+* Once the backend is finalized, it will be hosted on the server and you will not need to run npm start
+##
+* In misc/constants.ts, you will see a variable named BACKEND_URL, which should be set to localhost:3000
+* Changing this to https://munchmatch.scottmattera.net will send all fetch requests in the frontend to the server.
+
+## HOW TO ACCESS THE MYSQL DATABASE
+* Download some sort of mySQL editor (I have been using mySQL Workbench, which works fine)
+* Locate the connection.js file in the backend folder. This includes the credentials which will allow you to create a connection 
+in the mySQL editor
+* The database is constantly hosted on the server. If there is any problems accessing it, let me (Scott Mattera) know
+
+
+
+
+
+
+***
 ## Tutorials
 ### Ionic
 * How to Install and Develop Your First Ionic App – Step-by-Step Guide (MoldStud)
