@@ -41,7 +41,12 @@ docker labs)
 in the mySQL editor
 * The database is constantly hosted on the server. If there is any problems accessing it, let me (Scott Mattera) know
 
-
+## YELP API INFO
+* Search Command Syntax:
+* https://docs.developer.yelp.com/reference/v3_business_search
+* Ensure that the .env file that is in the discord is in your backend folder and don't commit it- it has our api key.
+* The documentation shows all of the possible keywords we can use in a search
+* The api will return an object with the 20 best results. 
 
 
 
