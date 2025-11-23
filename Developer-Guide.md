@@ -34,6 +34,7 @@ docker labs)
 ##
 * In misc/constants.ts, you will see a variable named BACKEND_URL, which should be set to localhost:3000
 * Changing this to https://munchmatch.scottmattera.net will send all fetch requests in the frontend to the server.
+* Note that currently the server is hosting an older pull of the repo, so this is mainly for when we deploy
 
 ## HOW TO ACCESS THE MYSQL DATABASE
 * Download some sort of mySQL editor (I have been using mySQL Workbench, which works fine)
