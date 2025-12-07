@@ -81,7 +81,7 @@ Artificial Intelligence: Python
 
 Database: MySQL
 
-Maps & Travel time: Google Maps API
+Restaurants in area: Yelp API
 
 Real Time Features: WebSockets (Socket.IO with Node.js)
 
